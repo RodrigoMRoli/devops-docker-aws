@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Deployed</title>
+    <link rel="stylesheet" href="css/index.css" />
+</head>
+<body>
+    <div class="confetti" id="confetti"></div>
+
+    <div class="wrap">
+        <div class="card" role="main">
+            <div class="badge">
+                <div class="check" aria-hidden="true">
+                    <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <circle class="ring" cx="32" cy="32" r="28" stroke="#22c55e" stroke-opacity="0.18"/>
+                        <path class="tick" d="M18 34l8.5 8L46 22" stroke="#22c55e" fill="none"/>
+                    </svg>
+                </div>
+            </div>
+
+            <div>
+                <h1 class="title">Your website has been deployed</h1>
+                <p class="meta">Deployment successful — live now. This page is a lightweight deployment confirmation.</p>
+
+                <div class="time" id="time">Deployed at: —</div>
+            </div>
+
+            <div class="right">
+                <button class="btn" onclick="location.reload()">Reload</button>
+                <div class="sub" style="margin-top:10px">Want more detail? Check your deployment logs.</div>
+            </div>
+        </div>
+    </div>
+</body>
+<script src="js/index.js"></script>
+</html></svg>
